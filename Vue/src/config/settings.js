@@ -12,7 +12,7 @@ export const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL || 'http://localh
 );
 
 //export const CURRENT_DATE = import.meta.env.VITE_CURRENT_DATE || getSystemDateString();
-const CUR_DATE = new Date(2026, 10, 23);
+const CUR_DATE = new Date();
 
 export const CURRENT_DATE = getSystemDateString(CUR_DATE);
 
