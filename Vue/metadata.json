@@ -1,0 +1,6 @@
+{
+  "name": "QueueCare",
+  "description": "Vue 3 starter project for multiple modular workspaces sharing a strict unified design: a common entry page, ticket number entry, and staff panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
